@@ -28,12 +28,6 @@ PROJECTS = [
         "atualização pelo Wi-Fi.",
         ["ESP32", "RFID", "Firebase", "IoT"],
     ),
-    (
-        "labirinto-eletricista",
-        "Jogo educativo para dinâmicas empresariais, com modo solo e multiplayer "
-        "cooperativo, que trabalha foco e tomada de decisão.",
-        ["JavaScript", "HTML", "CSS", "Multiplayer"],
-    ),
 ]
 
 MONTHS = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]

@@ -82,7 +82,6 @@ class Ailer:
 
 <p align="center">
   <a href="https://github.com/Ailer20/smart-locker-esp32"><img src="https://raw.githubusercontent.com/Ailer20/Ailer20/gh-pages/project-smart-locker-esp32.svg" alt="smart-locker-esp32" width="49%"></a>
-  <a href="https://github.com/Ailer20/labirinto-eletricista"><img src="https://raw.githubusercontent.com/Ailer20/Ailer20/gh-pages/project-labirinto-eletricista.svg" alt="labirinto-eletricista" width="49%"></a>
 </p>
 
 > 🔒 Boa parte do meu trabalho do dia a dia fica em repositórios privados: sistemas internos em Django e Next.js, painéis de BI e deploy com Docker e CI/CD.
