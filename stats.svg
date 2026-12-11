@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200" role="img" aria-label="Atividade no GitHub"><title>Atividade no GitHub</title><defs><linearGradient id="grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
+<style>
+  .title { font: 700 17px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: url(#grad); }
+  .label { font: 400 13.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8b949e; }
+  .value { font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #e6edf3; }
+  .big   { font: 800 30px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #e6edf3; }
+  .small { font: 400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8b949e; }
+  .desc  { font: 400 13.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #c9d1d9; }
+  .chip  { font: 600 11.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #c4b5fd; }
+  .fade  { opacity: 0; animation: fade .7s ease-out forwards; }
+  @keyframes fade { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+</style>
+<rect x="1" y="1" rx="12" width="418" height="198" fill="url(#bg)" stroke="url(#grad)" stroke-opacity=".7" stroke-width="1.5"/><text class="title" x="24" y="38">Atividade no GitHub</text><g class="fade" style="animation-delay:0.15s"><g transform="translate(24 62)" fill="none" stroke="#8b5cf6"><path d="M3 13V8M8 13V3M13 13V6" stroke-width="2" stroke-linecap="round"/></g><text class="label" x="50" y="74">Contribuições no último ano</text><text class="value" x="396" y="74" text-anchor="end">740</text></g><g class="fade" style="animation-delay:0.30s"><g transform="translate(24 88)" fill="none" stroke="#8b5cf6"><circle cx="8" cy="8" r="3" stroke-width="1.8"/><path d="M1 8h4M11 8h4" stroke-width="1.8" stroke-linecap="round"/></g><text class="label" x="50" y="100">Commits no último ano</text><text class="value" x="396" y="100" text-anchor="end">738</text></g><g class="fade" style="animation-delay:0.45s"><g transform="translate(24 114)" fill="none" stroke="#8b5cf6"><path d="M3 2.5h8.5a1 1 0 0 1 1 1V13H4a1 1 0 0 1-1-1z" stroke-width="1.6" stroke-linejoin="round"/><path d="M3 11a1 1 0 0 1 1-1h8.5" stroke-width="1.6"/></g><text class="label" x="50" y="126">Repositórios públicos</text><text class="value" x="396" y="126" text-anchor="end">8</text></g></svg>
