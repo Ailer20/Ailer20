@@ -1,115 +1,37 @@
-# Olá, eu sou Ailer Pimentel! 
+# Olá, eu sou o Ailer Pimentel 👋
 
-### Desenvolvedor Full Stack | Python (Django) & JavaScript (React)
+**Desenvolvedor Full Stack** · Python/Django · React/Next.js · Docker
 
-Sou um profissional em formação em Engenharia de Computação com experiência prática no desenvolvimento e manutenção de aplicações web completas. Minha paixão é construir soluções escaláveis, integrando o front-end moderno com o back-end robusto, e gerenciar o ciclo de vida completo do software na nuvem.
+Estudante de Engenharia de Computação e Assistente de Desenvolvedor de Software. Construo e mantenho aplicações web completas em produção, do banco de dados ao deploy automatizado, e nas horas vagas projetos de IoT com ESP32.
 
-Atualmente, atuo como Assistente de Desenvolvedor de Software, aplicando minhas habilidades em um ambiente de produção real.
+[![Portfólio](https://img.shields.io/badge/Portfólio-8A2BE2?style=flat-square&logo=googlechrome&logoColor=white)](https://ailerfolio-jtwjprcg.manus.space/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ailer-pimentel-74534a2a6/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ailer.pimentel.work@gmail.com)
 
----
-###  Minha Stack Tecnológica
+## Stack
 
-Como Desenvolvedor Full Stack, trabalho com um conjunto de ferramentas e linguagens que me permitem atuar em todas as camadas de uma aplicação:
+| | |
+| :-- | :-- |
+| **Back-end** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) |
+| **Front-end** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
+| **Dados** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) |
+| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **IoT** | ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
 
-| Categoria | Tecnologias Principais |
-| :--- | :--- |
-| **Back-end** | Python, Django, Django REST Framework, NodeJS |
-| **Front-end** | React, TypeScript, JavaScript, HTML5, CSS3 |
-| **Banco de Dados** | SQL (PostgreSQL, MySQL), Modelagem de Dados |
-| **Cloud & DevOps** | AWS (Deploy, Gerenciamento de Serviços), Git, GitHub |
-| **Dados & BI** | Microsoft Power BI, Fundamentos de Data Science |
+## Projetos em destaque
 
----
+| Projeto | Sobre | Tecnologias |
+| :-- | :-- | :-- |
+| [**smart-locker-esp32**](https://github.com/Ailer20/smart-locker-esp32) | Armário inteligente com 4 compartimentos: libera o acesso por cartão RFID, registra cada abertura e tem painel web em tempo real, modo offline e atualização pelo Wi-Fi. | ESP32, C++, Firebase |
+| [**labirinto-eletricista**](https://github.com/Ailer20/labirinto-eletricista) | Jogo educativo para dinâmicas empresariais, com modo solo e multiplayer cooperativo, que trabalha foco e tomada de decisão. | JavaScript, HTML, CSS |
 
-##  Tecnologias Atuais
+Boa parte do meu trabalho do dia a dia fica em repositórios privados: sistemas internos em Django e Next.js, painéis de BI e deploy com Docker e CI/CD.
 
-### Back-end, Banco de Dados e Cloud
+## No GitHub
 
-<p align="left">
-  <!-- Back-end -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="40" height="40"/> 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/poetry/poetry-original.svg" width="40" height="40" />
-  <!-- Banco de Dados -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40" />
-  <!-- Cloud/DevOps -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"  width="40" height="40"/>
-</p>
+<img src="https://raw.githubusercontent.com/Ailer20/Ailer20/gh-pages/stats.svg" alt="Atividade no GitHub">
 
-### Front-end Base
-
-<p align="left">
-  <!-- Front-end Base -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"  width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" height="40"/>
-</p>
-
----
-
-##  Em Aprendizagem Contínua
-
-### Back-end e Ferramentas
-
-<p align="left">
-  <!-- Back-end -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-plain-wordmark.svg" width="40" height="40"/>
-</p>
-
-### Front-end Moderno
-
-<p align="left">
-  <!-- Front-end -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg"  width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-plain.svg" width="40" height="40"/>
-</p>
-
-
-
-### Estatísticas do GitHub
-<!-- O serviço 'github-readme-stats' irá gerar as imagens dinamicamente. -->
-
-<!-- 1. BADGE DE ESTATÍSTICAS GERAIS (Escondendo o círculo de linguagem) -->
-[![Ailer's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ailer20&show_icons=true&theme=radical&hide=language )](https://github.com/anuraghazra/github-readme-stats )
-
-<!-- 2. BADGE DE LINGUAGENS MAIS USADAS (Com a exclusão de C, C++ e Cython) -->
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ailer20&layout=compact&theme=radical&exclude_langs=C,C++,Cython )](https://github.com/anuraghazra/github-readme-stats )
-
-
----
-### 🤝 Conecte-se Comigo
-
-<p align="left">
-  <!-- LinkedIn Badge -->
-  <a href="https://www.linkedin.com/in/ailer-pimentel-74534a2a6/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge">
-  </a>
-  <!-- Email Badge -->
-  <a href="mailto:ailer.pimentel.work@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge">
-  </a>
-</p>
-
-
----
-
-## 🚀 Meu Portfólio
-
-Para uma visão detalhada dos meus projetos e da minha jornada como desenvolvedor, acesse meu portfólio completo.
-
-<p align="left">
-  <a href="https://ailerfolio-jtwjprcg.manus.space/" target="_blank">
-    <img src="https://img.shields.io/badge/Acessar%20Portfólio-8A2BE2?style=for-the-badge&logo=rocket&logoColor=white" alt="Link para o Portfólio">
-  </a>
-</p>
-
-
----
-##  Minhas Contribuições Animadas
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Ailer20/Ailer20/gh-pages/github-contribution-grid-snake.gif" alt="Snake Game nas Contribuições do GitHub" />
-</p>
-
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ailer20/Ailer20/gh-pages/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ailer20/Ailer20/gh-pages/snake.svg" alt="Cobrinha comendo o gráfico de contribuições">
+</picture>
