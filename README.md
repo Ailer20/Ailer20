@@ -1,8 +1,8 @@
 # Olá, eu sou o Ailer Pimentel 👋
 
-**Desenvolvedor Full Stack** · Python/Django · React/Next.js · Docker
+**Desenvolvedor Full Stack Sênior** · Python/Django · React/Next.js · Docker
 
-Estudante de Engenharia de Computação e Assistente de Desenvolvedor de Software. Construo e mantenho aplicações web completas em produção, do banco de dados ao deploy automatizado, e nas horas vagas projetos de IoT com ESP32.
+Estudante de Engenharia de Computação e Desenvolvedor Full Stack Sênior na UEA. Construo e mantenho aplicações web completas em produção, do banco de dados ao deploy automatizado, e nas horas vagas projetos de IoT com ESP32.
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-8A2BE2?style=flat-square&logo=googlechrome&logoColor=white)](https://ailerfolio-jtwjprcg.manus.space/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ailer-pimentel-74534a2a6/)
